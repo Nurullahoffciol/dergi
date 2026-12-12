@@ -54,6 +54,7 @@ let currentStory = 0;
 stories.forEach((story, index) => {
   const card = document.createElement("article");
   card.className = "story-card";
+  if (index === 0) card.classList.add("is-active-story");
   card.setAttribute("role", "button");
   card.setAttribute("tabindex", index === 0 ? "0" : "-1");
   card.setAttribute("aria-label", `${story.title} kartını ilerlet`);
@@ -71,11 +72,13 @@ stories.forEach((story, index) => {
 function advanceStory() {
   if (currentStory >= stories.length) return;
   const activeCard = storyStack.children[currentStory];
+  activeCard.classList.remove("is-active-story");
   activeCard.classList.add("is-dismissed");
   activeCard.setAttribute("aria-hidden", "true");
   currentStory += 1;
   const nextCard = storyStack.children[currentStory];
   if (nextCard) {
+    nextCard.classList.add("is-active-story");
     nextCard.setAttribute("tabindex", "0");
     nextCard.focus({ preventScroll: true });
   }
