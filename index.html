@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#070b13">
+    <meta name="description" content="Urfa'nın seferleri: Şanlıurfa'nın tarihi, gezilecek yerleri ve yöresel lezzetleri için dijital bir keşif dergisi.">
+    <title>Urfa'nın Seferleri — Şehrin hikâyesine yolculuk</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="intro" id="intro" aria-label="Dergiye giriş">
+      <div class="intro-wash"></div>
+      <div class="intro-heading" id="introHeading">
+        <p class="eyebrow">DİJİTAL GEZİ DERGİSİ · 2026</p>
+        <h1>URFA'NIN SEFERLERİ<br><span>DERGİSİNE HOŞ GELDİNİZ</span></h1>
+        <p class="intro-instruction">LÜTFEN TIKLAYARAK İLERLEYİN</p>
+        <span class="intro-rule"></span>
+      </div>
+      <div class="story-stage" id="storyStage" aria-label="Şanlıurfa hikâye kartları">
+        <div class="story-backdrop"></div>
+        <div class="story-stack" id="storyStack"></div>
+        <div class="story-controls">
+          <span class="story-counter" id="storyCounter">01 / 06</span>
+          <span class="story-hint">KARTI KEŞFET <span aria-hidden="true">↗</span></span>
+        </div>
+        <button class="enter-button" id="enterButton" type="button" hidden>MENÜYE GİTMEK İÇİN TIKLAYIN <span aria-hidden="true">↗</span></button>
+      </div>
+      <button class="skip-intro" id="skipIntro" type="button">Girişi geç <span aria-hidden="true">↗</span></button>
+    </div>
+
+    <div class="site-shell" id="siteShell" inert>
+      <header class="site-header">
+        <a class="brand" href="#home" aria-label="Urfa'nın Seferleri ana sayfa">
+          <span class="brand-mark">US</span>
+          <span>URFA'NIN<br><b>SEFERLERİ</b></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Menüyü aç">☰</button>
+        <nav class="primary-nav" id="primaryNav" aria-label="Ana menü">
+          <a href="#kesfet">Keşfet</a>
+          <a href="#lezzetler">Lezzetler</a>
+          <a href="#tarih">Şehrin hafızası</a>
+          <a href="#roportaj">Röportaj</a>
+          <a href="#ekip">Emeği geçenler</a>
+          <a class="nav-donate" href="#bagis">Bağış yap <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-image"></div>
+          <div class="hero-content">
+            <p class="eyebrow"><span class="live-dot"></span> ŞANLIURFA'YI YERİNDE KEŞFET</p>
+            <h1>Bir şehir,<br><em>binlerce hikâye.</em></h1>
+            <p class="hero-copy">Taş sokaklardan sofralara, yaşayan bir tarihin izini sürün. Urfa'nın ruhuna açılan bu dijital yolculukta her durak yeni bir hikâye.</p>
+            <a class="button button-light" href="#kesfet">Yolculuğa başla <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-note"><span>37°09'K 38°47'D</span><span>ŞANLIURFA · TÜRKİYE</span></div>
+          <div class="hero-index">01 <span>/</span> 04</div>
+        </section>
+
+        <section class="welcome section-pad">
+          <p class="eyebrow">BU ŞEHRİN BİR HİKÂYESİ VAR</p>
+          <div class="welcome-grid">
+            <h2>Geçmişin izinde,<br><em>bugünün içinde.</em></h2>
+            <div class="welcome-copy">
+              <p>Şanlıurfa; her taşında başka bir çağın, her sofrasında başka bir anının saklı olduğu kadim bir şehir. Bu dergiyi, Urfa'nın kendine özgü dokusunu birlikte keşfetmek için hazırladık.</p>
+              <a class="text-link" href="#tarih">Şehrin hikâyesini oku <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="stat-row">
+            <div><strong>12.000+</strong><span>YILLIK TARİH</span></div>
+            <div><strong>2.000+</strong><span>YILLIK GELENEK</span></div>
+            <div><strong>1</strong><span>UNUTULMAZ ŞEHİR</span></div>
+          </div>
+        </section>
+
+        <section class="discover section-pad" id="kesfet">
+          <div class="section-heading">
+            <div><p class="eyebrow">01 — ŞEHRİ ADIM ADIM</p><h2>Görmeden dönme.</h2></div>
+            <p>Bir gölün dinginliğinden dünyanın en eski tapınak alanına: Urfa'nın her durağında başka bir zaman başlar.</p>
+          </div>
+          <article class="feature-row">
+            <div class="feature-photo photo-balıklı" role="img" aria-label="Balıklıgöl ve tarihi Urfa dokusu"><span class="photo-caption">ŞANLIURFA · BALIKLIGÖL</span></div>
+            <div class="feature-text">
+              <span class="item-number">01 / SUYUN HAFIZASI</span>
+              <h3>Balıklıgöl</h3>
+              <p>Şanlıurfa'nın merkezindeki Halil-ür Rahman Gölü, kentin en çok hatırlanan simgelerinden biri. Avlusunda yürürken suyun yüzeyinde süzülen sazanları, tarihi yapıları ve ziyaretçilerin sessizliğini aynı manzaranın içinde görürsünüz.</p>
+              <p>Rivayetler gölü Hz. İbrahim'in hikâyesiyle ilişkilendirir. Gölün kıyısındaki Rızvaniye Camii ve çevredeki taş mimari, burayı yalnızca bir ziyaret noktası değil, şehrin yaşayan belleğinin parçası hâline getirir. Sabahın erken saatleri, gölün sakinliğini hissetmek için güzel bir zamandır.</p>
+              <a class="text-link" href="https://maps.google.com/?q=Balıklıgöl+Şanlıurfa" target="_blank" rel="noreferrer">Haritada keşfet <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="feature-row feature-reverse">
+            <div class="feature-photo photo-gobekli" role="img" aria-label="Göbeklitepe arkeolojik alanı"><span class="photo-caption">ŞANLIURFA · GÖBEKLİTEPE</span></div>
+            <div class="feature-text">
+              <span class="item-number">02 / TAŞA İŞLENEN ZAMAN</span>
+              <h3>Göbeklitepe</h3>
+              <p>Şanlıurfa'nın yaklaşık 18 kilometre kuzeydoğusunda bulunan Göbeklitepe, anıtsal T biçimli dikilitaşlarıyla insanlık tarihine dair bildiklerimizi yeniden düşündüren bir Neolitik dönem alanıdır. UNESCO Dünya Mirası Listesi'nde yer alan bu arkeolojik alan, binlerce yıl öncesinin inanç ve topluluk yaşamına açılan eşsiz bir pencere sunar.</p>
+              <p>Alanı gezerken taşlara işlenmiş hayvan figürlerine dikkat edin; her kabartma geçmişten gelen küçük bir iz gibidir. Ziyaretinizi planlamadan önce resmi ziyaret saatlerini kontrol etmeyi ve sergi alanına da zaman ayırmayı unutmayın.</p>
+              <a class="text-link" href="https://maps.google.com/?q=Göbeklitepe" target="_blank" rel="noreferrer">Haritada keşfet <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="feature-row">
+            <div class="feature-photo photo-bazaar" role="img" aria-label="Şanlıurfa tarihi çarşısı"><span class="photo-caption">ŞANLIURFA · TARİHİ ÇARŞILAR</span></div>
+            <div class="feature-text">
+              <span class="item-number">03 / ŞEHRİN GÜNLÜK RİTMİ</span>
+              <h3>Gümrük Hanı ve çarşılar</h3>
+              <p>Şehrin tarihi çarşıları, bakırcıların sesinin baharat kokularına karıştığı canlı bir keşif rotasıdır. 16. yüzyıldan kalma Gümrük Hanı'nın avlusunda kısa bir mola verin; hanın taş kemerleri ve çay sohbetleri, Urfa'nın gündelik yaşamını yakından hissettirir.</p>
+              <p>Çevredeki Bakırcılar Çarşısı ve geleneksel dükkânlar el sanatlarını tanımak için güzel duraklardır. Alışveriş yaparken yerel ustalarla sohbet etmek, bir objenin ardındaki emeği ve hikâyeyi öğrenmenin en güzel yoludur.</p>
+              <a class="text-link" href="https://maps.google.com/?q=Gümrük+Hanı+Şanlıurfa" target="_blank" rel="noreferrer">Haritada keşfet <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </section>
+
+        <section class="quote-band">
+          <span class="quote-mark">“</span>
+          <blockquote>Urfa'yı gezmek, bir şehri değil; zamanın kendisini dinlemektir.</blockquote>
+          <span class="quote-credit">URFA'NIN SEFERLERİ · GEZİ NOTLARI</span>
+        </section>
+
+        <section class="food section-pad" id="lezzetler">
+          <div class="section-heading">
+            <div><p class="eyebrow">02 — SOFRANIN ETRAFINDA</p><h2>Bir tutam isot,<br><em>bolca hatıra.</em></h2></div>
+            <p>Urfa mutfağında yemek, paylaşmanın ve misafirperverliğin dili. Her tabakta kuşaktan kuşağa aktarılan bir emek var.</p>
+          </div>
+          <div class="food-grid">
+            <article class="food-card"><div class="food-photo photo-kebab" role="img" aria-label="Urfa kebabı"><span>01</span></div><div class="food-info"><span>ATEŞTE PİŞEN GELENEK</span><h3>Urfa kebabı</h3><p>Kuzu etinin sade baharatlarla yoğrulup köz ateşinde pişirilmesiyle hazırlanan Urfa kebabı, lezzetini malzemenin doğallığından ve ustasının elinden alır. Yanında közlenmiş biber, taze yeşillik ve ince lavaşla sunulur.</p></div></article>
+            <article class="food-card"><div class="food-photo photo-cigkofte" role="img" aria-label="Çiğ köfte ve isot"><span>02</span></div><div class="food-info"><span>SOHBETİN PAYLAŞILANI</span><h3>Urfa çiğ köftesi</h3><p>İnce bulgur, isot, salça ve sabırla yoğrulan çiğ köfte, sofrada çoğu zaman marul ve limonla paylaşılır. Geleneksel usulde etli hazırlanabilse de günümüzde etsiz seçenekler de yaygındır; tercih edilen usulü sormak iyi bir fikir.</p></div></article>
+            <article class="food-card"><div class="food-photo photo-lahmacun" role="img" aria-label="Urfa lahmacunu"><span>03</span></div><div class="food-info"><span>İNCE HAMUR, KÖZ ATEŞİ</span><h3>Şanlıurfa lahmacunu</h3><p>İncecik açılan hamurun üzerine yayılan baharatlı harç taş fırında pişirilir. Urfa usulü lahmacun, bol yeşillikle ve sofranın kalabalığıyla güzelleşir; sıcak sıcak paylaşılır.</p></div></article>
+            <article class="food-card"><div class="food-photo photo-bostana" role="img" aria-label="Bostana salatası"><span>04</span></div><div class="food-info"><span>SOFRANIN TAZE EŞLİKÇİSİ</span><h3>Bostana</h3><p>Domates, salatalık, biber ve taze otlarla hazırlanan bostana, ekşili ve ferah tadıyla zengin sofraların sevilen eşlikçisidir. Mevsiminde, yerel malzemelerle yapılanı bambaşka bir lezzet taşır.</p></div></article>
+          </div>
+          <p class="food-note">Yerel tarifler evden eve değişebilir; bu çeşitlilik Urfa sofrasının güzelliğidir.</p>
+        </section>
+
+        <section class="history section-pad" id="tarih">
+          <div class="history-image"><span class="photo-caption">TAŞIN, ZAMANIN VE HAFIZANIN ŞEHRİ</span></div>
+          <div class="history-content">
+            <p class="eyebrow">03 — KATMAN KATMAN TARİH</p>
+            <h2>Şehrin hafızası,<br><em>taşlara kazılı.</em></h2>
+            <p>Şanlıurfa, Yukarı Mezopotamya'nın önemli yerleşim alanlarından biri. Bölgenin tarihi; Neolitik dönemden antik uygarlıklara, farklı inanç ve kültürlerin bir arada yaşadığı yüzyıllara uzanır. Bu uzun geçmiş, şehrin mimarisinde ve gündelik geleneklerinde hâlâ hissedilir.</p>
+            <p>Göbeklitepe'nin anıtsal taşları, Harran'ın konik kubbeli evleri, Balıklıgöl çevresindeki tarihî yapılar ve eski çarşılar; ziyaretçiye tek bir anlatı değil, yan yana duran pek çok dönem sunar. Harran, geleneksel mimarisi ve tarihî eğitim merkeziyle Urfa gezisine ayrı bir rota ekler.</p>
+            <p>Urfa'yı anlamak için yalnızca yapılara bakmak yetmez: avlularda yapılan sohbetleri dinlemek, taş sokaklarda yavaşlamak ve yerel kültüre saygıyla yaklaşmak da bu yolculuğun parçasıdır. Her ziyaret, şehrin hikâyesine bugünden eklenen küçük bir nottur.</p>
+            <a class="button button-outline" href="https://whc.unesco.org/en/list/1572/" target="_blank" rel="noreferrer">Göbeklitepe hakkında <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+
+        <section class="interview section-pad" id="roportaj">
+          <div class="section-heading">
+            <div><p class="eyebrow">04 — BİR SOHBET, BİR HATIRA</p><h2>Öğretmenimizle<br><em>Urfa üzerine.</em></h2></div>
+            <p>Şehre dair merak ettiklerimizi İngilizce öğretmenimizle konuştuk. Röportajımızı izleyin.</p>
+          </div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/f2gD5LOwKuA" title="Urfa'nın Seferleri — İngilizce öğretmenimizle röportaj" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="video-caption">URFA'NIN SEFERLERİ · ÖĞRETMENİMİZLE RÖPORTAJ</p>
+        </section>
+
+        <section class="contributors section-pad" id="ekip">
+          <div class="section-heading">
+            <div><p class="eyebrow">BU YOLCULUĞU HAZIRLAYANLAR</p><h2>Birlikte anlattık.</h2></div>
+            <p>Bu dijital dergi; araştırma, fikir ve emeklerini paylaşan arkadaşlarımızın ortak çalışmasıdır.</p>
+          </div>
+          <div class="team-lead">
+            <span class="team-avatar avatar-n">N</span><div><span>PROJE SAHİBİ &amp; EDİTÖR</span><h3>NURULLAH DURMUŞ</h3></div><span class="team-star">✳</span>
+          </div>
+          <div class="team-grid">
+            <article class="team-card"><span class="team-avatar avatar-c">Çİ</span><span>ARAŞTIRMA &amp; İÇERİK</span><h3>ÇINAR İNAN</h3></article>
+            <article class="team-card"><span class="team-avatar avatar-m">M</span><span>FİKİR &amp; İÇERİK</span><h3>MUHAMMED EYMEN TÜRK</h3></article>
+            <article class="team-card"><span class="team-avatar avatar-a">A</span><span>İÇERİK &amp; DÜZENLEME</span><h3>ABDURRAHMAN BASAN</h3></article>
+            <article class="team-card"><span class="team-avatar avatar-nh">N</span><span>ARAŞTIRMA &amp; DÜZENLEME</span><h3>NEZİR HANÇER</h3></article>
+          </div>
+          <p class="team-note">Ekip portreleri için henüz fotoğraf sağlanmadığından, kişileri yanlış tanıtabilecek görseller yerine özgün harfli portreler kullanılmıştır.</p>
+        </section>
+
+        <section class="donation section-pad" id="bagis">
+          <div class="donation-art"><div class="donation-orbit"></div><span>DESTEKLE<br>YOLCULUĞU</span><b>↗</b></div>
+          <div class="donation-copy"><p class="eyebrow">BU DERGİYİ BEĞENDİNİZ Mİ?</p><h2>Bir kahve de<br><em>sizden olsun.</em></h2><p>Bu bağımsız öğrenci projesine gönlünüzden koptuğu kadar destek olabilirsiniz. Bağış yapmak için IBAN ve alıcı bilgileri proje sahibi tarafından ayrıca paylaşılmalıdır.</p><button class="button button-light" id="donateButton" type="button">Bağış bilgilerini gör <span aria-hidden="true">↗</span></button></div>
+        </section>
+
+        <section class="contact section-pad" id="iletisim">
+          <p class="eyebrow">BİZE ULAŞIN</p><h2>Bir fikriniz mi var?<br><em>Konuşalım.</em></h2>
+          <a class="contact-email" href="mailto:nurullahdurmus@urfaninsefirleri.tech">nurullahdurmus@urfaninsefirleri.tech <span aria-hidden="true">↗</span></a>
+          <p>Görüş, öneri ve sorularınız için bize e-posta gönderebilirsiniz.</p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">US</span><span>URFA'NIN<br><b>SEFERLERİ</b></span></a><p>Şehrin hikâyesine<br>birlikte yolculuk.</p><a class="back-top" href="#home">Başa dön ↑</a></div>
+        <div class="footer-bottom">
+          <span>© 2026 URFANINSEFIRLERI · TÜM HAKLARI SAKLIDIR.</span>
+          <div><a href="#yasal">Gizlilik ve kullanım</a><a href="#yasal">Yasal bilgiler</a></div>
+          <span class="powered">POWERED BY <b>NURULLAH DURMUŞ</b></span>
+        </div>
+        <div class="legal" id="yasal">
+          <p><b>İçerik ve doğruluk:</b> Bu site bilgilendirme ve eğitim amacıyla hazırlanmış bir öğrenci projesidir. Gezi bilgileri zaman içinde değişebilir; ziyaret öncesinde ilgili kurumların güncel duyurularını kontrol edin. İçerik, profesyonel seyahat danışmanlığı veya resmî kurum görüşü niteliği taşımaz.</p>
+          <p><b>Gizlilik:</b> Bu statik web sitesi ziyaretçilerden hesap bilgisi veya kişisel veri toplamaz. İletişim bağlantısı e-posta uygulamanızı açar; gönderdiğiniz e-postadaki bilgiler yalnızca mesajınıza yanıt vermek için kullanılır. Üçüncü taraf görsel ve video hizmetleri kendi gizlilik politikalarına tabidir.</p>
+          <p><b>Bağış ve fikrî mülkiyet:</b> Bağış bilgileri doğrulanmış alıcı bilgileri sağlanana kadar yayımlanmaz. Dergideki metin ve tasarım proje ekibinin çalışmasıdır; fotoğraflar ilgili kaynakların kullanım koşullarına tabidir. <a href="https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l,_Urfa_2015-11.jpg" target="_blank" rel="noreferrer">Balıklıgöl: Hamdigumus (CC0)</a>; <a href="https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_tepe.JPG" target="_blank" rel="noreferrer">Göbeklitepe: Benefits (CC BY-SA 3.0)</a>; <a href="https://commons.wikimedia.org/wiki/File:Street_scene,_%C5%9Eanl%C4%B1urfa.jpg" target="_blank" rel="noreferrer">Şanlıurfa sokak fotoğrafı: Radosław Botev (CC BY 3.0 PL)</a>. Hata, telif veya kaldırma talebi için <a href="mailto:nurullahdurmus@urfaninsefirleri.tech">bizimle iletişime geçin</a>.</p>
+        </div>
+      </footer>
+    </div>
+
+    <a class="floating-donate" href="#bagis" id="floatingDonate" aria-label="Bağış bölümüne git">♡ <span>Bağış yap</span></a>
+    <dialog class="donate-dialog" id="donateDialog">
+      <button class="dialog-close" id="dialogClose" aria-label="Pencereyi kapat" type="button">×</button>
+      <p class="eyebrow">GÖNÜLDEN TEŞEKKÜRLER</p><h2>Bağış bilgileri</h2>
+      <p>Yanlış bir hesaba yönlendirmemek için doğrulanmış IBAN ve alıcı adı bilgileri burada henüz paylaşılmıyor. Bilgi almak için proje sahibiyle e-posta üzerinden iletişime geçebilirsiniz.</p>
+      <a class="button button-dark" href="mailto:nurullahdurmus@urfaninsefirleri.tech?subject=Ba%C4%9F%C4%B1%C5%9F%20bilgisi%20talebi">E-posta gönder <span aria-hidden="true">↗</span></a>
+      <small>Lütfen bağış açıklamasında isminizi belirtin.</small>
+    </dialog>
+  </body>
+</html>
